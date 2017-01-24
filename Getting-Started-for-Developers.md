@@ -27,11 +27,14 @@ From the [DocumentDB Studio](https://github.com/mingaliu/DocumentDBStudio) creat
 ### 6. Create AppSecrets.config  
 If you don't already have it create a file `\src\Api\AppSecrets.config`
 
-### 7. Ensure that AppSecrets.config is setup to authenticate to the local DocumentDB Emulator  
+### 7. Ensure that AppSecrets.config is setup to authenticate to the local DocumentDB Emulator and contains user credentials and api keys to initialize the platform  
 ```
 <configuration>
 	<appSettings>
 		<add key="DocumentDb.AuthKey" value="C2y6yDjf5/R+ob0N8A7Cgv30VRDJIWEHLM+4QDU5DE2nQ9nDuVTqobD4b8mGGyPMbIZnqyMsEcaGQy67XIw/Jw==" />
+                <add key="Postman.ApiKey" value="<insert your api key here>" />
+		<add key="PlatformAdmin.Username" value="<insert your username here>" />
+		<add key="PlatformAdmin.Password" value="<insert your password here>" />
 	</appSettings>
 </configuration>
 ```
